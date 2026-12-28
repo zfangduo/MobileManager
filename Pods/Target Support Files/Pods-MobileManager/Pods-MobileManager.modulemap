@@ -1,0 +1,6 @@
+framework module Pods_MobileManager {
+  umbrella header "Pods-MobileManager-umbrella.h"
+
+  export *
+  module * { export * }
+}
